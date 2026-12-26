@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/card.svg" alt="IOT-Mobile + IOT-backend — IoT face registration" width="100%">
+</p>
+
 # IOT-backend
 
 Backend for the IoT face-registration system. An Express API stores accounts,
